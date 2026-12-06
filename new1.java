@@ -25,10 +25,14 @@
 //         System.out.println(s.add(10, 20));
 //     }
 // }
+// class new1{
+//     public static void main(String args[]){
+//         System.out.println("Hello World");
+//         space s = new space();
+//         System.out.println(s.add(10, 20));
+//     }
+// }
+
 class new1{
-    public static void main(String args[]){
-        System.out.println("Hello World");
-        space s = new space();
-        System.out.println(s.add(10, 20));
-    }
+    
 }
