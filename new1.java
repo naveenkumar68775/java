@@ -56,5 +56,6 @@ class new{
     }
     old o = new old();
     system.out.println("Hello World");
-    
+    System.out.println("Hello World"+ o.display());
+
 }
