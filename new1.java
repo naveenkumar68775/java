@@ -33,6 +33,28 @@
 //     }
 // }
 
-class new1{
+// class new1{
+    
+// }
+
+class old{
+    void display(){
+        System.out.println("Hello World");
+    }
+    old(){
+        System.out.println("Constructor");
+    }
+}
+class new{
+    public static void main(String args[]){
+        System.out.println("Hello World");
+        space s = new space();
+        System.out.println(s.add(10, 20));
+    }
+    new(){
+        System.out.println("Constructor");
+    }
+    old o = new old();
+    system.out.println("Hello World");
     
 }
